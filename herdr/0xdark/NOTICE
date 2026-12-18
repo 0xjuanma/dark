@@ -1,0 +1,13 @@
+0xdark for Herdr
+
+The seven mods in mods/ (0xdark-agents, 0xdark-spaces, 0xdark-tabs, 0xdark-pane,
+0xdark-files, 0xdark-changes, 0xdark-picker) are modified copies of mods that
+ship with Herdr 0.1.21 (agents, spaces, tabs, pane, files, changes, picker).
+Herdr is licensed under the Apache License, Version 2.0; a copy is in
+LICENSE-HERDR. Each mod's mod.json records the original it was copied from in
+"cloned_from", and the changes are marked with "0xdark" comments in the code.
+
+New files (neon.js, models.js, gen_icons.py, gen_ui.py, sync.sh, the icons in
+mods/0xdark-agents/icons and mods/0xdark-agents/ui, arc.svg, tick.svg), the
+layout and the theme are part of the 0xdark theme collection and are licensed
+under the MIT License in the repository's root LICENSE.

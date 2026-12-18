@@ -1,0 +1,192 @@
+{
+  "id": "root",
+  "type": "row",
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "children": [
+        {
+          "id": "spaces",
+          "type": "block",
+          "content": {
+            "mod": "0xdark-spaces"
+          },
+          "size": {
+            "weight": 1
+          },
+          "min": 90
+        },
+        {
+          "id": "agents",
+          "type": "block",
+          "content": {
+            "mod": "0xdark-agents"
+          },
+          "size": {
+            "weight": 2
+          },
+          "min": 120
+        }
+      ],
+      "size": {
+        "px": 260
+      },
+      "min": 180,
+      "max": 420,
+      "divider": {
+        "width": 1,
+        "color": "border",
+        "hover": "accent",
+        "active": "accent"
+      }
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "content": {
+            "mod": "0xdark-tabs"
+          },
+          "size": {
+            "px": 30
+          }
+        },
+        {
+          "id": "main",
+          "type": "block",
+          "content": {
+            "tab": "active",
+            "pane": {
+              "header": {
+                "content": {
+                  "mod": "0xdark-pane"
+                },
+                "height": 28
+              },
+              "background": "background",
+              "border": {
+                "width": 1,
+                "color": "border"
+              },
+              "focus": {
+                "width": 1,
+                "color": "accent"
+              },
+              "veil": 0.20000000298023224,
+              "gap": 4,
+              "lone": true
+            }
+          },
+          "background": "chrome"
+        }
+      ],
+      "size": {
+        "weight": 3
+      },
+      "min": 360
+    },
+    {
+      "id": "panel",
+      "type": "column",
+      "children": [
+        {
+          "id": "files",
+          "type": "block",
+          "content": {
+            "mod": "0xdark-files",
+            "props": {
+              "bare": true
+            }
+          },
+          "size": {
+            "weight": 3
+          },
+          "min": 120
+        },
+        {
+          "id": "changes",
+          "type": "block",
+          "content": {
+            "mod": "0xdark-changes",
+            "props": {
+              "bare": true
+            }
+          },
+          "size": {
+            "weight": 2
+          },
+          "min": 100
+        }
+      ],
+      "size": {
+        "px": 340
+      },
+      "min": 240,
+      "max": 700,
+      "divider": {
+        "width": 1,
+        "color": "border",
+        "hover": "accent",
+        "active": "accent"
+      }
+    }
+  ],
+  "title": "0xdark",
+  "background": "chrome",
+  "theme": "0xdark",
+  "terminal_padding": [
+    8,
+    14
+  ],
+  "divider": {
+    "width": 1,
+    "color": "border",
+    "hover": "accent",
+    "active": "accent"
+  },
+  "colors": {
+    "background": "#000000",
+    "foreground": "#cccccc",
+    "selection": "#004d4d",
+    "ansi0": "#1a1a1a",
+    "ansi1": "#ff0055",
+    "ansi2": "#00ff88",
+    "ansi3": "#ffff00",
+    "ansi4": "#4488ff",
+    "ansi5": "#ff0088",
+    "ansi6": "#00cccc",
+    "ansi7": "#cccccc",
+    "ansi8": "#555555",
+    "ansi9": "#ff6699",
+    "ansi10": "#66ffaa",
+    "ansi11": "#ffff66",
+    "ansi12": "#88bbff",
+    "ansi13": "#ff66cc",
+    "ansi14": "#00ffff",
+    "ansi15": "#ffffff",
+    "canvas": "#000000",
+    "chrome": "#000000",
+    "surface": "#0d0d0d",
+    "popover": "#0d0d0d",
+    "raised": "#1a1a1a",
+    "hover": "#141414",
+    "selected": "#1a1a1a",
+    "border": "#1a1a1a",
+    "input": "#404040",
+    "muted": "#aaaaaa",
+    "dim": "#666666",
+    "accent": "#ff0055",
+    "accent_foreground": "#ffffff",
+    "solid": "#ff0055",
+    "solid_foreground": "#ffffff",
+    "working": "#00ffff",
+    "blocked": "#ff0055",
+    "done": "#00ff88",
+    "idle": "#555555",
+    "unknown": "#555555"
+  }
+}
