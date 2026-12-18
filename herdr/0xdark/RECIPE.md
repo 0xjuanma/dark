@@ -34,7 +34,7 @@ Text is Herdr's default UI font. Every color comes from the 0xdark theme (`theme
   6. glitch blocks `▖▘▝▗░▒▓█` flickering out of step
 
   Helper rows and the folded sidebar use a small 17px version of the same spinner. Tabs and pane headers show only a still 6px cyan square, and the picker a cyan `●`.
-- **Needs you (blocked):** the agent row, the space row and the tab pulse hot pink behind their content (opacity 0.04 to 0.22 over 1.6s). A "Needs you" pill (agent row, pane header) or a `!` tile (tabs, space rows, the folded rail) blinks (opacity 0.25 to 1 over 1s). The Dock icon shows how many agents need you (macOS).
+- **Needs you (blocked):** the agent row, the space row and the tab pulse hot pink behind their content (opacity 0.04 to 0.22 over 1.6s). A "Needs you" pill (pane header; agent rows when grouped by space or pinned) or a `!` tile (agent rows in the default priority sort, tabs, space rows, the folded rail) blinks (opacity 0.25 to 1 over 1s). The Dock icon shows how many agents need you (macOS).
 - **Done:** a green (`#00ff88`) tick springs in with a small overshoot in the agent row, the tab, the pane header and the folded spaces rail. It springs again the next time that agent finishes.
 - **Idle:** a gray ring (`#555555`).
 - **Git marks** in Files and Changes, as boxed 2px-line icons:
@@ -94,7 +94,7 @@ Text is Herdr's default UI font. Every color comes from the 0xdark theme (`theme
 - **After editing `neon.js`** in `0xdark-agents`, run `sync.sh` so every mod gets the change.
 - **Band width:** the agent band's width comes from the sidebar's width, so it can lag a moment while you drag the sidebar edge.
 - **A terminal in two blocks flickers.** Showing the focused agent in its own block as well as the tab made both resize constantly. This layout shows terminals only through the active tab.
-- **Stacks can't take tab headers.** This Herdr version rejected `"header": "tabs"` on a `stack` ("expected struct Header"), so Files and Changes are a column, not a tabbed stack. The tab strip's Files and Changes buttons are stock: they target a `panel-body` stack this layout doesn't have, so they only show or hide the whole right panel.
+- **Stacks can't take tab headers.** This Herdr version rejected `"header": "tabs"` on a `stack` ("expected struct Header"), so Files and Changes are a column, not a tabbed stack. The tab strip's Files and Changes buttons are stock: they target a `panel-body` stack this layout doesn't have, so they only show the right panel and never hide it.
 - **Model badges are Claude Code only**, and only for agents on this machine. Other agents show no badge.
 - **Typings aren't included.** `gpui-kit.d.ts` and `jsconfig.json` are left out; `herdr-app types <mod folder>` writes them again.
 - **Dark only.** The layout sets hex colors, which apply in light mode too.
