@@ -45,3 +45,7 @@ code --install-extension *.vsix
 ## Usage
 
 `Cmd+Shift+P` → `Preferences: Color Theme` → Select any `0xDark` theme
+
+## Herdr
+
+This repo also holds **0xdark**, a [Herdr](https://herdr.dev) layout and theme in the Neon palette. See [`herdr/0xdark`](herdr/0xdark) and its [recipe](herdr/0xdark/RECIPE.md) for install steps. The `herdr/` folder is left out of the VS Code extension.
