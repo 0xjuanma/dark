@@ -1,10 +1,10 @@
 # 0xdark
 
+![0xdark: spaces and agents on the left, panes in the middle, files and changes on the right](preview.gif)
+
 A black, high-contrast layout and theme for [Herdr](https://herdr.dev), in the Neon colors of the
 [0xdark theme collection](https://github.com/0xjuanma/dark): hot pink for focus and "needs you",
 cyan for working agents, green for done.
-
-![0xdark: spaces and agents on the left, panes in the middle, files and changes on the right](preview.png)
 
 ## The window
 
